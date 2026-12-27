@@ -1,6 +1,6 @@
 from pathlib import Path
 
-floor_rule = "Cover your soup, wipe your splatter, and if you reheat fish in here, you owe the whole floor an apology in writing."
-floor_path = Path("/output/entry.txt")
-floor_path.parent.mkdir(parents=True, exist_ok=True)
-floor_path.write_text(floor_rule.strip())
+lid_rule = "If your lunch needs a lid, a wipe, and a warning label, it also needs a meeting room far from my desk."
+lid_path = Path("/output/entry.txt")
+lid_path.parent.mkdir(parents=True, exist_ok=True)
+lid_path.write_text(lid_rule.strip())
